@@ -148,7 +148,7 @@ def _validate(df: pyam.IamDataFrame) -> pyam.IamDataFrame:
                 _dt = datetime.strptime(f"2020-{d}", "%Y-%m-%d %H:%M%z")
             except ValueError:
                 try:
-                    datetime.strptime(f"2020-{d}", "%Y-%m-%d %H:%M")  # noqa
+                    datetime.strptime(f"2020-{d}", "%Y-%m-%d %H:%M")
                 except ValueError:
                     raise ValueError(f"Invalid subannual timeslice: {d}")
 
