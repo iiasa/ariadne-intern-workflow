@@ -12242,3 +12242,78 @@
 - Fiscal Spending|Residential and Commercial|Reduced taxes|Low:
     description: Fiscal spending for tax reductions base/low/high case
     unit: billion EUR2020/yr
+- Minerals|Gadolinium|Electrolysers:
+    description: Gadolinium demand for electrolyzers
+    unit: kt/yr
+- Minerals|Gallium|Cars:
+    description: Gallium demand for motor vehicles (light duty vehicles, trucks, busses)
+    unit: kt/yr
+- Minerals|Gallium|Wind:
+    description: Gallium demand for wind power plants
+    unit: kt/yr
+- Minerals|Lead|Power Plants (renewable):
+    description: Lead demand for other renewable power plants (biomass, geothermal,
+      hydro, CSP, stationary fuel cells)
+    unit: kt/yr
+- Minerals|Magnesium|Power Plants (renewable):
+    description: Magnesium demand for other renewable power plants (biomass, geothermal,
+      hydro, CSP, stationary fuel cells)
+    unit: kt/yr
+- Minerals|Manganese|Power Plants (renewable):
+    description: Manganese demand for other renewable power plants (biomass, geothermal,
+      hydro, CSP, stationary fuel cells)
+    unit: kt/yr
+- Minerals|Molybdenum|Electrolysers:
+    description: Molybdenum demand for electrolyzers
+    unit: kt/yr
+- Minerals|Molybdenum|Other Conversion Technologies:
+    description: Molybdenum demand for other conversion technologies
+    unit: kt/yr
+- Minerals|Molybdenum|Power Plants (fossil + nuclear):
+    description: Molybdenum demand for conventional thermal power plants (fossil +
+      nuclear)
+    unit: kt/yr
+- Minerals|Molybdenum|Power Plants (renewable):
+    description: Molybdenum demand for other renewable power plants (biomass, geothermal,
+      hydro, CSP, stationary fuel cells)
+    unit: kt/yr
+- Minerals|Molybdenum|Wind:
+    description: Molybdenum demand for wind power plants
+    unit: kt/yr
+- Minerals|Palladium|PV:
+    description: Palladium demand for PV power plants
+    unit: kt/yr
+- Minerals|Phosphorus|Electrolysers:
+    description: Phosphorus demand for electrolyzers
+    unit: kt/yr
+- Minerals|Silicon|Electrolysers:
+    description: Silicon demand for electrolyzers
+    unit: kt/yr
+- Minerals|Strontium|Electrolysers:
+    description: Strontium demand for electrolyzers
+    unit: kt/yr
+- Minerals|Sulfur|Cars:
+    description: Sulfur demand for motor vehicles (light duty vehicles, trucks, busses)
+    unit: kt/yr
+- Minerals|Titanium|Power Plants (renewable):
+    description: Titanium demand for other renewable power plants (biomass, geothermal,
+      hydro, CSP, stationary fuel cells)
+    unit: kt/yr
+- Minerals|Vanadium|Other Conversion Technologies:
+    description: Vanadium demand for other conversion technologies
+    unit: kt/yr
+- Minerals|Vanadium|Power Plants (renewable):
+    description: Vanadium demand for other renewable power plants (biomass, geothermal,
+      hydro, CSP, stationary fuel cells)
+    unit: kt/yr
+- Minerals|Zinc|Electrolysers:
+    description: Zinc demand for electrolyzers
+    unit: kt/yr
+- Minerals|Zinc|Power Plants (renewable):
+    description: Zinc demand for other renewable power plants (biomass, geothermal,
+      hydro, CSP, stationary fuel cells)
+    unit: kt/yr
+- Minerals|Zirconium|Power Plants (renewable):
+    description: Zirconium demand for other renewable power plants (biomass, geothermal,
+      hydro, CSP, stationary fuel cells)
+    unit: kt/yr
